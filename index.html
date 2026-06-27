@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sheridus | CAD Design Engineer</title>
+  <meta name="description" content="Sheridus – Professional CAD Design Engineer specializing in mechanical design, architectural drafting, product modeling, and simulation using AutoCAD, SolidWorks, Fusion 360, and Revit." />
+  <meta property="og:title" content="Sheridus | CAD Design Engineer" />
+  <meta property="og:description" content="Precision-crafted engineering designs from mechanical assemblies to architectural BIM models." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ░░ PRELOADER ░░ -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <div class="preloader-ring ring-2"></div>
+      <div class="preloader-ring ring-3"></div>
+      <span class="preloader-text">INITIALIZING</span>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" role="navigation" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Sheridus home">
+        <span class="logo-bracket">[</span>SHD<span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+        <li><a href="#portfolio" class="nav-link" id="nav-portfolio">Portfolio</a></li>
+        <li><a href="#workflow" class="nav-link" id="nav-workflow">Workflow</a></li>
+        <li><a href="#testimonials" class="nav-link" id="nav-testimonials">Clients</a></li>
+        <li><a href="#contact" class="nav-link nav-cta" id="nav-contact">Hire Me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ░░ HERO ░░ -->
+    <section id="hero" aria-labelledby="hero-heading">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-badge animate-fade-up" style="animation-delay:0.2s">
+          <span class="badge-dot"></span> Available for Projects
+        </div>
+        <h1 id="hero-heading" class="hero-title animate-fade-up" style="animation-delay:0.4s">
+          <span class="title-line">Precision</span>
+          <span class="title-line gradient-text">CAD Design</span>
+          <span class="title-line">Engineering</span>
+        </h1>
+        <p class="hero-sub animate-fade-up" style="animation-delay:0.6s">
+          Hi, I'm <strong>Sheridus</strong> — a CAD Design Engineer crafting precise mechanical, architectural, and product models with AutoCAD, SolidWorks, Fusion 360 &amp; Revit.
+        </p>
+        <div class="hero-actions animate-fade-up" style="animation-delay:0.8s">
+          <a href="#portfolio" class="btn btn-primary" id="hero-view-work">View My Work</a>
+          <a href="#contact" class="btn btn-ghost" id="hero-contact">Get In Touch</a>
+        </div>
+        <div class="hero-stats animate-fade-up" style="animation-delay:1s">
+          <div class="hero-stat">
+            <span class="stat-num" data-target="120">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects Done</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num" data-target="40">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint animate-fade-up" style="animation-delay:1.2s" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ░░ ABOUT ░░ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-container">
+        <div class="section-tag reveal">// ABOUT ME</div>
+        <h2 id="about-heading" class="section-title reveal">Engineering Ideas Into <span class="gradient-text">Reality</span></h2>
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-img-wrapper">
+              <div class="about-avatar-ring">
+                <div class="about-avatar-inner">
+                  <canvas id="about-canvas" width="260" height="260" aria-hidden="true"></canvas>
+                </div>
+              </div>
+              <div class="about-badge-floating software-badge" style="--delay:0s">
+                <img src="https://img.icons8.com/color/48/autodesk-autocad.png" alt="AutoCAD" width="28" height="28" loading="lazy" />AutoCAD
+              </div>
+              <div class="about-badge-floating software-badge" style="--delay:0.3s">
+                <img src="https://img.icons8.com/color/48/solidworks.png" alt="SolidWorks" width="28" height="28" loading="lazy" />SolidWorks
+              </div>
+              <div class="about-badge-floating software-badge" style="--delay:0.6s">
+                <img src="https://img.icons8.com/color/48/autodesk-fusion-360.png" alt="Fusion 360" width="28" height="28" loading="lazy" />Fusion 360
+              </div>
+              <div class="about-badge-floating software-badge" style="--delay:0.9s">
+                <img src="https://img.icons8.com/color/48/autodesk-revit.png" alt="Revit" width="28" height="28" loading="lazy" />Revit
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <p class="about-bio">
+              With over <strong>8 years</strong> of experience in CAD design engineering, I specialize in transforming complex ideas into precise, production-ready models. From detailed mechanical assemblies and industrial components to full-scale architectural BIM models — I deliver designs that are accurate, clean, and manufacturable.
+            </p>
+            <p class="about-bio">
+              My workflow combines engineering rigor with creative problem-solving. Whether you need a single-part drawing or an entire facility layout, I bring the same level of dedication and precision to every project.
+            </p>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">AutoCAD</span>
+                  <span class="skill-percent">98%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="98"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">SolidWorks</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Fusion 360</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Revit / BIM</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">FEA / Simulation</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary" id="about-cta" style="margin-top:2rem">Let's Work Together</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SERVICES ░░ -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="section-container">
+        <div class="section-tag reveal">// WHAT I DO</div>
+        <h2 id="services-heading" class="section-title reveal">Specialized <span class="gradient-text">Services</span></h2>
+        <p class="section-sub reveal">Comprehensive CAD solutions for mechanical, architectural, and product design challenges.</p>
+        <div class="services-grid">
+
+          <article class="service-card reveal" id="service-mechanical" aria-labelledby="service-mechanical-title">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M24 4v6M24 38v6M4 24h6M38 24h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <path d="M8.5 8.5l4.24 4.24M35.26 35.26l4.24 4.24M39.5 8.5l-4.24 4.24M12.74 35.26l-4.24 4.24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 id="service-mechanical-title" class="service-title">Mechanical Design</h3>
+            <p class="service-desc">Complete mechanical part and assembly design including gears, shafts, brackets, and complex mechanisms using SolidWorks and Fusion 360.</p>
+            <ul class="service-list" role="list">
+              <li>3D Part & Assembly Modeling</li>
+              <li>GD&T Drawings</li>
+              <li>Sheet Metal Design</li>
+              <li>Parametric Modeling</li>
+            </ul>
+            <div class="service-tag">SolidWorks · Fusion 360</div>
+          </article>
+
+          <article class="service-card reveal" id="service-architectural" aria-labelledby="service-architectural-title">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6 42h36M10 42V20l14-12 14 12v22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="19" y="30" width="10" height="12" rx="1" stroke="currentColor" stroke-width="2"/>
+                <rect x="13" y="22" width="7" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+                <rect x="28" y="22" width="7" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 id="service-architectural-title" class="service-title">Architectural CAD</h3>
+            <p class="service-desc">Professional 2D floor plans, elevations, sections, and site plans for residential and commercial projects using AutoCAD and Revit.</p>
+            <ul class="service-list" role="list">
+              <li>Floor Plans & Elevations</li>
+              <li>Construction Documents</li>
+              <li>Site Layout Planning</li>
+              <li>As-Built Drawings</li>
+            </ul>
+            <div class="service-tag">AutoCAD · Revit</div>
+          </article>
+
+          <article class="service-card reveal" id="service-product" aria-labelledby="service-product-title">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="8" y="14" width="32" height="22" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M16 36l-4 6h24l-4-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20 14V8a4 4 0 018 0v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="24" cy="25" r="4" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 id="service-product-title" class="service-title">Product Modeling</h3>
+            <p class="service-desc">Industrial and consumer product design from concept to detailed production drawings, optimized for manufacturing and aesthetics.</p>
+            <ul class="service-list" role="list">
+              <li>Concept to Prototype</li>
+              <li>Surface Modeling</li>
+              <li>Rendering & Visualization</li>
+              <li>DFM Analysis</li>
+            </ul>
+            <div class="service-tag">Fusion 360 · SolidWorks</div>
+          </article>
+
+          <article class="service-card reveal" id="service-bim" aria-labelledby="service-bim-title">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M24 6L42 16v16L24 42 6 32V16L24 6z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M24 6v36M6 16l18 10 18-10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="24" cy="24" r="4" fill="currentColor" opacity="0.3"/>
+              </svg>
+            </div>
+            <h3 id="service-bim-title" class="service-title">BIM Modeling</h3>
+            <p class="service-desc">Full Building Information Modeling services using Revit — coordinating architecture, structure, and MEP for clash-free construction documents.</p>
+            <ul class="service-list" role="list">
+              <li>3D BIM Models (LOD 200–400)</li>
+              <li>MEP Coordination</li>
+              <li>Clash Detection</li>
+              <li>Quantity Takeoffs</li>
+            </ul>
+            <div class="service-tag">Revit · AutoCAD</div>
+          </article>
+
+          <article class="service-card reveal" id="service-fea" aria-labelledby="service-fea-title">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6 36L18 12l8 14 6-8 10 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="18" cy="12" r="3" fill="currentColor" opacity="0.5"/>
+                <circle cx="26" cy="26" r="3" fill="currentColor" opacity="0.5"/>
+                <circle cx="32" cy="18" r="3" fill="currentColor" opacity="0.5"/>
+                <circle cx="42" cy="36" r="3" fill="currentColor" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 id="service-fea-title" class="service-title">Simulation & FEA</h3>
+            <p class="service-desc">Finite element analysis and motion simulation to validate designs before manufacturing — reducing prototyping cost and time to market.</p>
+            <ul class="service-list" role="list">
+              <li>Structural FEA</li>
+              <li>Thermal Analysis</li>
+              <li>Motion Simulation</li>
+              <li>Design Optimization</li>
+            </ul>
+            <div class="service-tag">SolidWorks Simulation</div>
+          </article>
+
+          <article class="service-card reveal" id="service-convert" aria-labelledby="service-convert-title">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="6" y="8" width="16" height="20" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                <rect x="26" y="20" width="16" height="20" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M22 18h4M22 24l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 id="service-convert-title" class="service-title">2D to 3D Conversion</h3>
+            <p class="service-desc">Transform legacy 2D drawings, sketches, or PDF blueprints into accurate, parametric 3D models ready for manufacturing or visualization.</p>
+            <ul class="service-list" role="list">
+              <li>PDF to 3D Model</li>
+              <li>Sketch to CAD</li>
+              <li>Reverse Engineering</li>
+              <li>File Format Conversion</li>
+            </ul>
+            <div class="service-tag">AutoCAD · SolidWorks</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ PORTFOLIO ░░ -->
+    <section id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="section-container">
+        <div class="section-tag reveal">// MY WORK</div>
+        <h2 id="portfolio-heading" class="section-title reveal">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-sub reveal">A selection of precision engineering and design projects across multiple industries.</p>
+
+        <!-- Filter Buttons -->
+        <div class="portfolio-filters reveal" role="group" aria-label="Portfolio filters">
+          <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+          <button class="filter-btn" data-filter="mechanical" id="filter-mechanical">Mechanical</button>
+          <button class="filter-btn" data-filter="architectural" id="filter-architectural">Architectural</button>
+          <button class="filter-btn" data-filter="product" id="filter-product">Product</button>
+          <button class="filter-btn" data-filter="simulation" id="filter-simulation">Simulation</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolio-grid" role="list">
+
+          <article class="portfolio-card reveal" data-category="mechanical" id="proj-engine" role="listitem" aria-labelledby="proj-engine-title">
+            <div class="portfolio-img-wrap">
+              <img src="assets/cad_mechanical_engine.jpg" alt="Complex mechanical engine assembly CAD model" loading="lazy" />
+              <div class="portfolio-overlay">
+                <button class="portfolio-expand" data-project="0" aria-label="View Engine Assembly project details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Mechanical</span>
+              <h3 id="proj-engine-title" class="portfolio-title">V6 Engine Assembly</h3>
+              <p class="portfolio-sub">SolidWorks · 247 components · Full animation</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="architectural" id="proj-tower" role="listitem" aria-labelledby="proj-tower-title">
+            <div class="portfolio-img-wrap">
+              <img src="assets/cad_architecture_building.jpg" alt="Modern glass tower architectural BIM model" loading="lazy" />
+              <div class="portfolio-overlay">
+                <button class="portfolio-expand" data-project="1" aria-label="View Glass Tower project details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Architectural</span>
+              <h3 id="proj-tower-title" class="portfolio-title">Commercial Tower BIM</h3>
+              <p class="portfolio-sub">Revit · LOD 350 · 32 floors · MEP coordinated</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="product" id="proj-drone" role="listitem" aria-labelledby="proj-drone-title">
+            <div class="portfolio-img-wrap">
+              <img src="assets/cad_product_drone.jpg" alt="Industrial drone product design CAD model" loading="lazy" />
+              <div class="portfolio-overlay">
+                <button class="portfolio-expand" data-project="2" aria-label="View Surveillance Drone project details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Product Design</span>
+              <h3 id="proj-drone-title" class="portfolio-title">Industrial Surveillance Drone</h3>
+              <p class="portfolio-sub">Fusion 360 · Full rendering · DFM ready</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="mechanical" id="proj-blueprint" role="listitem" aria-labelledby="proj-blueprint-title">
+            <div class="portfolio-img-wrap">
+              <img src="assets/cad_blueprint_industrial.jpg" alt="Industrial machine AutoCAD blueprint technical drawing" loading="lazy" />
+              <div class="portfolio-overlay">
+                <button class="portfolio-expand" data-project="3" aria-label="View Industrial Press project details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Mechanical</span>
+              <h3 id="proj-blueprint-title" class="portfolio-title">Industrial Press Machine</h3>
+              <p class="portfolio-sub">AutoCAD · GD&T detailed · ISO standards</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="simulation" id="proj-turbine" role="listitem" aria-labelledby="proj-turbine-title">
+            <div class="portfolio-img-wrap">
+              <img src="assets/cad_fea_turbine.jpg" alt="Aerospace turbine FEA stress analysis visualization" loading="lazy" />
+              <div class="portfolio-overlay">
+                <button class="portfolio-expand" data-project="4" aria-label="View Turbine FEA project details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Simulation</span>
+              <h3 id="proj-turbine-title" class="portfolio-title">Turbine Blade FEA Analysis</h3>
+              <p class="portfolio-sub">SolidWorks Sim · Thermal + Structural · Optimized</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card reveal" data-category="architectural" id="proj-interior" role="listitem" aria-labelledby="proj-interior-title">
+            <div class="portfolio-img-wrap">
+              <img src="assets/cad_interior_office.jpg" alt="Modern office interior architectural visualization" loading="lazy" />
+              <div class="portfolio-overlay">
+                <button class="portfolio-expand" data-project="5" aria-label="View Office Interior project details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Architectural</span>
+              <h3 id="proj-interior-title" class="portfolio-title">Corporate Office Interior</h3>
+              <p class="portfolio-sub">Revit · Interior BIM · Photorealistic render</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ WORKFLOW ░░ -->
+    <section id="workflow" aria-labelledby="workflow-heading">
+      <div class="section-container">
+        <div class="section-tag reveal">// MY PROCESS</div>
+        <h2 id="workflow-heading" class="section-title reveal">How I <span class="gradient-text">Work</span></h2>
+        <p class="section-sub reveal">A structured, client-focused process that ensures accurate results every time.</p>
+        <div class="workflow-timeline">
+          <div class="workflow-line" aria-hidden="true"></div>
+
+          <div class="workflow-step reveal" id="step-1">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-card">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h24M4 16h18M4 26h12"/><circle cx="26" cy="24" r="5"/><path d="M24 24l2 2 3-3"/></svg>
+              </div>
+              <h3 class="step-title">Project Brief</h3>
+              <p class="step-desc">Deep dive into your requirements, constraints, and goals. Review reference materials, sketches, or existing drawings.</p>
+            </div>
+          </div>
+
+          <div class="workflow-step reveal" id="step-2">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-card">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="24" height="24" rx="2"/><path d="M10 16l4 4 8-8"/></svg>
+              </div>
+              <h3 class="step-title">Concept & Approval</h3>
+              <p class="step-desc">Develop initial concept sketches or preliminary 3D layouts for your review. Iterate until the direction is confirmed.</p>
+            </div>
+          </div>
+
+          <div class="workflow-step reveal" id="step-3">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-card">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4v24M4 12l12-8 12 8"/><rect x="10" y="18" width="12" height="10" rx="1"/></svg>
+              </div>
+              <h3 class="step-title">CAD Modeling</h3>
+              <p class="step-desc">Full parametric 3D modeling with precise dimensions and tolerances. Regular check-ins during this phase to ensure alignment.</p>
+            </div>
+          </div>
+
+          <div class="workflow-step reveal" id="step-4">
+            <div class="step-number" aria-hidden="true">04</div>
+            <div class="step-card">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="16" r="12"/><path d="M10 12l4 8 3-5 3 5 4-8"/></svg>
+              </div>
+              <h3 class="step-title">Simulation & QA</h3>
+              <p class="step-desc">Where applicable, run FEA, motion, or thermal analysis. Full quality check against design specifications and standards.</p>
+            </div>
+          </div>
+
+          <div class="workflow-step reveal" id="step-5">
+            <div class="step-number" aria-hidden="true">05</div>
+            <div class="step-card">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 28V14l8-10 8 10v14"/><rect x="13" y="20" width="6" height="8"/><path d="M4 28h24"/></svg>
+              </div>
+              <h3 class="step-title">Delivery & Support</h3>
+              <p class="step-desc">Deliver all source files, drawings, and exports in your required format. Post-delivery support for revisions and questions.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ TESTIMONIALS ░░ -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-container">
+        <div class="section-tag reveal">// CLIENT WORDS</div>
+        <h2 id="testimonials-heading" class="section-title reveal">What Clients <span class="gradient-text">Say</span></h2>
+        <div class="testimonials-wrapper reveal">
+          <div class="testimonials-track" id="testimonials-track" aria-live="polite" aria-label="Client testimonials carousel">
+
+            <div class="testimonial-slide active" role="group" aria-label="Testimonial 1 of 5">
+              <div class="testimonial-card">
+                <div class="quote-icon" aria-hidden="true">"</div>
+                <p class="testimonial-text">Sheridus delivered our complete factory layout in AutoCAD with exceptional precision. Every pipe route, equipment placement, and dimension was exactly what we needed. Highly professional work.</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar" aria-hidden="true">DM</div>
+                  <div class="author-info">
+                    <span class="author-name">David Mitchell</span>
+                    <span class="author-role">Plant Manager, NovaTech Manufacturing</span>
+                  </div>
+                  <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 2 of 5">
+              <div class="testimonial-card">
+                <div class="quote-icon" aria-hidden="true">"</div>
+                <p class="testimonial-text">The SolidWorks assembly model for our robotic arm was beyond our expectations. Perfectly parametric, fully constrained, and the motion simulation saved us weeks of physical testing.</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar" aria-hidden="true">SR</div>
+                  <div class="author-info">
+                    <span class="author-name">Sophia Reyes</span>
+                    <span class="author-role">Lead Engineer, RoboVision Labs</span>
+                  </div>
+                  <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 3 of 5">
+              <div class="testimonial-card">
+                <div class="quote-icon" aria-hidden="true">"</div>
+                <p class="testimonial-text">Our Revit BIM model for the 28-story mixed-use tower was completed ahead of schedule with zero clash issues. The coordination between architectural, structural, and MEP was flawless.</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar" aria-hidden="true">AK</div>
+                  <div class="author-info">
+                    <span class="author-name">Ahmed Khalil</span>
+                    <span class="author-role">Project Director, Apex Developments</span>
+                  </div>
+                  <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 4 of 5">
+              <div class="testimonial-card">
+                <div class="quote-icon" aria-hidden="true">"</div>
+                <p class="testimonial-text">I had a rough product sketch and Sheridus turned it into a complete Fusion 360 model ready for CNC machining. The attention to detail in the DFM analysis alone saved us thousands in tooling costs.</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar" aria-hidden="true">JW</div>
+                  <div class="author-info">
+                    <span class="author-name">James Walker</span>
+                    <span class="author-role">Founder, Kinetic Goods Co.</span>
+                  </div>
+                  <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide" role="group" aria-label="Testimonial 5 of 5">
+              <div class="testimonial-card">
+                <div class="quote-icon" aria-hidden="true">"</div>
+                <p class="testimonial-text">The FEA stress analysis on our pressure vessel was thorough and well-documented. Sheridus identified a critical weak point we had completely missed. Absolutely saved our product timeline.</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar" aria-hidden="true">LP</div>
+                  <div class="author-info">
+                    <span class="author-name">Laura Petrov</span>
+                    <span class="author-role">R&D Director, FluidSystems Inc.</span>
+                  </div>
+                  <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="testimonial-controls">
+            <button class="testi-btn" id="testi-prev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="testi-dots" id="testi-dots" role="tablist" aria-label="Testimonial navigation">
+              <button class="testi-dot active" data-index="0" role="tab" aria-selected="true" aria-label="Testimonial 1"></button>
+              <button class="testi-dot" data-index="1" role="tab" aria-selected="false" aria-label="Testimonial 2"></button>
+              <button class="testi-dot" data-index="2" role="tab" aria-selected="false" aria-label="Testimonial 3"></button>
+              <button class="testi-dot" data-index="3" role="tab" aria-selected="false" aria-label="Testimonial 4"></button>
+              <button class="testi-dot" data-index="4" role="tab" aria-selected="false" aria-label="Testimonial 5"></button>
+            </div>
+            <button class="testi-btn" id="testi-next" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT ░░ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="section-tag reveal">// GET IN TOUCH</div>
+        <h2 id="contact-heading" class="section-title reveal">Start a <span class="gradient-text">Project</span></h2>
+        <p class="section-sub reveal">Ready to bring your design to life? Send me the details and I'll get back to you within 24 hours.</p>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-info-card" id="contact-email">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="contact-info-label">Email</span>
+                <a href="mailto:sheridus@caddesign.pro" class="contact-info-value">sheridus@caddesign.pro</a>
+              </div>
+            </div>
+            <div class="contact-info-card" id="contact-location">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-info-label">Location</span>
+                <span class="contact-info-value">Available Worldwide · Remote</span>
+              </div>
+            </div>
+            <div class="contact-info-card" id="contact-response">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+              </div>
+              <div>
+                <span class="contact-info-label">Response Time</span>
+                <span class="contact-info-value">Within 24 Hours</span>
+              </div>
+            </div>
+            <div class="contact-social">
+              <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="#" class="social-link" id="social-behance" aria-label="Behance portfolio">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 1.2.836 1.884 2.108 1.884.950 0 1.598-.446 1.817-1.245l3.83.585zm-5.101-7.5c-1.08 0-1.84.63-2.01 1.73h3.87c-.08-1.07-.77-1.73-1.86-1.73zM8.707 15c.666 0 1.438-.237 1.438-1.374 0-1.15-.772-1.415-1.438-1.415H5v2.789h3.707zm.032-4.717c.638 0 1.154-.248 1.154-1.263 0-.996-.516-1.257-1.154-1.257H5v2.52h3.739zM1 4h5.698C8.552 4 11 4.51 11 7.38c0 1.438-.786 2.37-2.031 2.8C10.338 10.54 11 11.55 11 13.18 11 16.14 8.988 17 6.984 17H1V4z"/></svg>
+              </a>
+              <a href="#" class="social-link" id="social-upwork" aria-label="Upwork profile">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H8.005v7.33c-.002 1.348-1.013 2.44-2.362 2.44-1.348 0-2.36-1.092-2.36-2.44V3.492H1v7.33c0 2.874 2.176 5.198 4.643 5.198 2.462 0 4.738-2.324 4.738-5.198l-.018-.748c.474 1.06 1.06 2.143 1.78 3.07L9.756 21h2.617l1.268-4.931c1.09.748 2.372 1.234 3.802 1.234 3.022 0 5.505-2.444 5.505-5.405-.001-2.878-2.522-5.28-4.387-5.28z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Full Name</label>
+                <input type="text" id="form-name" name="name" placeholder="John Doe" autocomplete="name" required />
+                <span class="form-error" id="error-name" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email Address</label>
+                <input type="email" id="form-email" name="email" placeholder="john@company.com" autocomplete="email" required />
+                <span class="form-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="form-service">Service Needed</label>
+              <select id="form-service" name="service" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option value="mechanical">Mechanical Design</option>
+                <option value="architectural">Architectural CAD</option>
+                <option value="product">Product Modeling</option>
+                <option value="bim">BIM Modeling</option>
+                <option value="fea">Simulation & FEA</option>
+                <option value="conversion">2D to 3D Conversion</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form-error" id="error-service" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="form-budget">Estimated Budget</label>
+              <select id="form-budget" name="budget">
+                <option value="" disabled selected>Select a budget range...</option>
+                <option value="small">Under $500</option>
+                <option value="medium">$500 – $2,000</option>
+                <option value="large">$2,000 – $5,000</option>
+                <option value="enterprise">$5,000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Project Details</label>
+              <textarea id="form-message" name="message" rows="5" placeholder="Describe your project, deliverables, timeline, and any reference materials..." required></textarea>
+              <span class="form-error" id="error-message" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+              <span class="btn-text">Send Message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+            <div class="form-success" id="form-success" role="status" aria-live="polite" style="display:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22,4 12,14.01 9,11.01"/></svg>
+              Message sent! I'll reply within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo footer-logo" aria-label="Sheridus home"><span class="logo-bracket">[</span>SHD<span class="logo-bracket">]</span></a>
+          <p class="footer-tagline">Precision Engineering.<br/>Extraordinary Design.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul role="list">
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#services" class="footer-link">Services</a></li>
+            <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-col-title">Software</h4>
+          <ul role="list">
+            <li><span class="footer-link">AutoCAD</span></li>
+            <li><span class="footer-link">SolidWorks</span></li>
+            <li><span class="footer-link">Fusion 360</span></li>
+            <li><span class="footer-link">Revit / BIM</span></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-col-title">Connect</h4>
+          <ul role="list">
+            <li><a href="#" class="footer-link">LinkedIn</a></li>
+            <li><a href="#" class="footer-link">Behance</a></li>
+            <li><a href="#" class="footer-link">Upwork</a></li>
+            <li><a href="mailto:sheridus@caddesign.pro" class="footer-link">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Sheridus. All rights reserved.</p>
+        <p class="footer-made">Engineered with <span aria-hidden="true">⚙️</span> precision</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ░░ LIGHTBOX MODAL ░░ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-content">
+        <span id="lightbox-cat" class="portfolio-cat"></span>
+        <h2 id="lightbox-title" class="lightbox-title"></h2>
+        <p id="lightbox-desc" class="lightbox-desc"></p>
+        <div id="lightbox-tags" class="lightbox-tags"></div>
+        <div class="lightbox-meta" id="lightbox-meta"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
